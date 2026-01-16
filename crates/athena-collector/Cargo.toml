@@ -1,0 +1,18 @@
+[package]
+name = "athena-collector"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Event collector for ATHENA"
+
+[dependencies]
+athena-core = { path = "../athena-core" }
+athena-hal = { path = "../athena-hal" }
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

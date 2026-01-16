@@ -1,0 +1,19 @@
+[package]
+name = "athena-hal"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Hardware Abstraction Layer for ATHENA"
+
+[dependencies]
+athena-core = { path = "../athena-core" }
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+async-trait = "0.1"
+sysinfo = "0.31"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util", "macros"] }
+mockall.workspace = true
